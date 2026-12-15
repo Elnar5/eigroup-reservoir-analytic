@@ -178,15 +178,9 @@ Full list in `pyproject.toml`.
 
 ---
 
-## Daily handoffs (process audit)
+## Development process
 
-This project was built across 6 working days. Each day's progress, decisions,
-and findings are documented:
-
-- `DAY_01_HANDOFF.md` — Foundation, Part A
-- `DAY_02_HANDOFF.md` — Real data + Part B + first findings
-- `DAY_03_HANDOFF.md` — Part C sweep + 5 charts
-- `DAY_04_HANDOFF.md` — Part D clustering (Zone B + Zone C two-story)
+The project was built over six working days in stages: data foundation, real-data metrics, the Vsh cutoff sweep with bootstrap uncertainty, and per-zone clustering.
 
 ---
 
